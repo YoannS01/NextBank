@@ -22,7 +22,6 @@ async function OtherAccountsWrapper({ clientId, currentAccountId }) {
 export default async function AccountDetail({ params }) {
     const { id: accountId } = await params;
 
-    // Récupérer l'ID du client depuis le compte
     const accountResponse = await fetch(
         `${process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'}/api/accounts/${accountId}`,
         { cache: 'no-store' }

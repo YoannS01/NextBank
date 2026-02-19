@@ -6,8 +6,6 @@ const Header = () => {
             <div className="max-w-6xl mx-auto px-6">
                 <nav className="flex items-center justify-between h-16">
 
-                    {/* Logo */}
-
                     <Link
                         href="/"
                         className="text-white text-xl font-semibold tracking-tight"
@@ -15,7 +13,6 @@ const Header = () => {
                         💶 Next Bank
                     </Link>
 
-                    {/* Navigation */}
                     <ul className="flex items-center gap-8 text-sm">
                         <li>
                             <Link
